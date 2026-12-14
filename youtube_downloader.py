@@ -1,5 +1,17 @@
 import os
+import shutil
+import subprocess
 import threading
+import os
+
+"ffmpeg_location": FFMPEG_DIR,
+APP_DIR = os.path.dirname(os.path.abspath(__file__))
+FFMPEG_DIR = os.path.join(APP_DIR, "ffmpeg", "bin")
+
+FFMPEG_EXE = os.path.join(FFMPEG_DIR, "ffmpeg.exe")
+
+if os.path.exists(FFMPEG_EXE):
+    os.environ["PATH"] = FFMPEG_DIR + os.pathsep + os.environ.get("PATH", "")
 import customtkinter as ctk
 import yt_dlp
 from tkinter import filedialog, messagebox
