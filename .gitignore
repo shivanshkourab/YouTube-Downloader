@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.vscode/
+.idea/
+build/
+dist/
+*.spec
+.buildozer/
+bin/
+*.apk
+*.aab
+*.exe
