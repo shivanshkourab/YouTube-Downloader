@@ -43,8 +43,8 @@ jobs:
       - name: Install Buildozer
         run: |
           python -m pip install --upgrade pip
-          pip install "Cython==0.29.36" buildozer
-
+      pip install "Cython==0.29.36"
+pip install "git+https://github.com/AccelQuasarDragon/buildozer.git@bed510d3d0c728dee2fc0282d7e4e236883afa5d"
       - name: Build APK
         run: buildozer android debug
 
